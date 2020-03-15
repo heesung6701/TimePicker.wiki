@@ -10,6 +10,8 @@
 
 [clockBorderColor](https://github.com/heesung6701/TimePicker/wiki/clockBorderColor)
 
+[clockBorderWidth](https://github.com/heesung6701/TimePicker/wiki/clockBorderWidth)
+
 [centerImage](https://github.com/heesung6701/TimePicker/wiki/centerImage)
 
 #### Time
